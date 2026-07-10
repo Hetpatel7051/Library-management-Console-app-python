@@ -1,0 +1,15 @@
+[2026-07-10 11:53:13] ACTION: Book Issued
+[2026-07-10 11:53:58] ACTION: Book Issued
+[2026-07-10 11:54:41] ACTION: Book Returned
+[2026-07-10 11:55:25] ACTION: Book Issued
+[2026-07-10 11:58:29] ACTION: Book Returned
+[2026-07-10 11:58:45] ACTION: Book Issued
+[2026-07-10 11:59:12] ACTION: Book Returned
+[2026-07-10 11:59:26] ACTION: Book Returned
+[2026-07-10 11:59:39] ACTION: Book Returned
+[2026-07-10 12:23:33] ACTION: Book Issued
+[2026-07-10 12:24:53] ACTION: Book Issued
+[2026-07-10 12:26:18] ACTION: Book Issued
+[2026-07-10 12:47:58] ACTION: Book Issued
+[2026-07-10 13:55:16] ACTION: Book Returned
+[2026-07-10 14:08:54] ACTION: Book Issued
